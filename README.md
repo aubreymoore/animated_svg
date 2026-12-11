@@ -1,3 +1,3 @@
 # README.md
 
-Please have a look at [https://aubreymoore.github.io/pca.svg](https://aubreymoore.github.io/pca.svg)
+Please have a look at [https://aubreymoore.github.io/pca.html](https://aubreymoore.github.io/pca.html).
