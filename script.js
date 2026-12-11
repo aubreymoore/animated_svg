@@ -33,7 +33,7 @@ function bindButtons() {
 
 async function loadSVG() {
   try {
-    const response = await fetch("test.svg");
+    const response = await fetch("temp1.svg");
 
     if (!response.ok) {
       throw new Error(`HTTP error! Status: ${response.status}`);
