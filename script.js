@@ -1,47 +1,67 @@
 console.clear();
+
 const svgns = "http://www.w3.org/2000/svg";
-const demo = document.querySelector("svg");
 let count = 0;
 const colorArray = ["#94c356", "#46a4cc", "#a63e4b"];
 
-/*
-for (let j = 0; j < 4; j++) {
-  for (let i = 0; i < 4; i++) {
-    count++;
-
-    let newSquare = document.createElementNS(svgns, "rect");
-    let txt = document.createElementNS(svgns, "text");
-    demo.appendChild(newSquare);
-    demo.appendChild(txt);
-    txt.textContent = count;
-
-    gsap.set(newSquare, {
-      attr: {
-        x: 200 * i,
-        y: j * 200,
-        width: 200,
-        height: 200,
-        fill: colorArray[count % 3]
-      }
-    });
-    gsap.set(txt, {
-      attr: { x: 200 * i + 100, y: j * 200 + 115, "text-anchor": "middle" }
-    });
-  }
-}
-*/
-
-let targets = gsap.utils.toArray("button");
-
-targets.forEach((obj) => {
-  obj.addEventListener("click", animateViewBox);
-});
+// Keep a reference to the dynamically loaded <svg>
+let demo = null;
 
 function animateViewBox() {
-  let moveTo = this.getAttribute("data-view");
+  if (!demo) {
+    console.warn("SVG is not loaded yet.");
+    return;
+  }
+
+  const moveTo = this.getAttribute("data-view");
+  if (!moveTo) return;
+
   gsap.to(demo, {
     duration: 1,
     attr: { viewBox: moveTo },
     ease: "power3.inOut"
   });
 }
+
+function bindButtons() {
+  const buttons = gsap.utils.toArray("button");
+  buttons.forEach((btn) => {
+    btn.removeEventListener("click", animateViewBox);
+    btn.addEventListener("click", animateViewBox);
+  });
+}
+
+async function loadSVG() {
+  try {
+    const response = await fetch("test.svg");
+
+    if (!response.ok) {
+      throw new Error(`HTTP error! Status: ${response.status}`);
+    }
+
+    const svgText = await response.text();
+    const container = document.getElementById("svg-container");
+
+    if (!container) {
+      throw new Error("Missing #svg-container element in HTML.");
+    }
+
+    container.innerHTML = svgText;
+
+    // Select the <svg> *after* injecting it
+    demo = container.querySelector("svg");
+    if (!demo) {
+      throw new Error("No <svg> element found inside test.svg.");
+    }
+
+    console.log("SVG loaded successfully:", demo);
+    bindButtons();
+
+    // Start your animation or manipulation function here
+    // startAnimation(demo);
+  } catch (error) {
+    console.error("Failed to load SVG:", error);
+  }
+}
+
+loadSVG();
