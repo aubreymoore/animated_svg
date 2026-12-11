@@ -33,7 +33,7 @@ function bindButtons() {
 
 async function loadSVG() {
   try {
-    const response = await fetch("temp1.svg");
+    const response = await fetch("temp.svg");
 
     if (!response.ok) {
       throw new Error(`HTTP error! Status: ${response.status}`);
@@ -51,7 +51,7 @@ async function loadSVG() {
     // Select the <svg> *after* injecting it
     demo = container.querySelector("svg");
     if (!demo) {
-      throw new Error("No <svg> element found inside test.svg.");
+      throw new Error("No <svg> element found inside temp.svg.");
     }
 
     console.log("SVG loaded successfully:", demo);
