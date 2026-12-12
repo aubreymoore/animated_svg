@@ -24,7 +24,7 @@ The best solution for me is to use Chrome (actually Chromium) with the SVG Navig
 
 ## Results
 - There are 3 distinct shape clusters. I have not yet figured out what is happening here.
-- Live trees and dead trees seem to spatially segregated. 
+- Live trees and dead trees seem to spatially segregated, indicating that building an efficient classification model to differentiate between for the 2 classes likely.
 - There is widespread noise in the form of odd shapes which appear to be the result of occlusions (adjacent objects glommed together).
 There are 6 instances apparent when the `live trees` button is pressed and 3  instances apparent when the `dead trees` button is pressed.
 Noisy shapes need to be detected and removed from the dataset.                                   
