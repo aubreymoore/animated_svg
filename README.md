@@ -6,7 +6,7 @@ Please have a look at the animated plot and then read the details below.
 I am working on a project to automatically detect coconut rhinoceros beetle (CRB) damage to coconut palm trees extracted from digital images by the SAM segmentation model.
 For details, see [this presentation](https://zenodo.org/records/22984117). 
 
-In 2025, 3,985 images were recorded during a an [automated roadside CRB damage survey of Efate Island](https://github.com/aubreymoore/Efate2025) SAM detected 11,913 coconut palm trees and returned a silhouettes (segregation masks) for each one.
+In 2025, 3,985 images were recorded during a an [automated roadside CRB damage survey of Efate Island](https://github.com/aubreymoore/Efate2025). SAM detected 11,913 coconut palm trees and returned a silhouettes (segregation masks) for each one.
 A shape descriptor consisting of the first six Hu invariant moments was calculated for each silhouette. Five hundred silhouetttes were selected at random to serve as a training set.
 
 During exploratory data analysis of the training dataset, principal component analysis (PCA) was performed on the shape descriptors to look for clustering of different tree shapes. 
