@@ -6,7 +6,7 @@ I am working on a project to automatically detect coconut rhinoceros beetle (CRB
 For details, see [this presentation](https://zenodo.org/records/22984117). 
 
 In 2024, several thousand images were recorded during a an automated roadside CRB damage survey of Efate Island. 
-Five hundred tree silhouettes were selected at random to use as a training set. A shape descriptor consisting of the first six Hu invariant moments was calculated for each silhouette.
+Five hundred tree silhouettes (segregation masks returned by SAM) were selected at random to use as a training set. A shape descriptor consisting of the first six Hu invariant moments was calculated for each silhouette.
 
 During exploratory data analysis, principal component analysis (PCA) was performed on the shape descriptors to look for clustering of different tree shapes. 
 Here is a plot of the PCA results:
