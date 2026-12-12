@@ -1,6 +1,7 @@
 # README.md
 
-This repository was built to host an animated SVG on a GitHub page at [https://aubreymoore.github.io/animated_svg/pca.html](https://aubreymoore.github.io/animated_svg/pca.html).
+This repository was built to host an animated plot on a GitHub page at [https://aubreymoore.github.io/animated_svg/pca.html](https://aubreymoore.github.io/animated_svg/pca.html).
+Please have a look at the animated plot and then read the details below.
 
 I am working on a project to automatically detect coconut rhinoceros beetle (CRB) damage to coconut palm trees extracted from digital images by the SAM segmentation model.
 For details, see [this presentation](https://zenodo.org/records/22984117). 
@@ -9,7 +10,7 @@ In 2024, several thousand images were recorded during a an automated roadside CR
 Five hundred tree silhouettes (segregation masks returned by SAM) were selected at random to use as a training set. A shape descriptor consisting of the first six Hu invariant moments was calculated for each silhouette.
 
 During exploratory data analysis, principal component analysis (PCA) was performed on the shape descriptors to look for clustering of different tree shapes. 
-Here is a plot of the PCA results:
+Here is a static plot of the PCA results:
 
 ![](temp.svg)
 
@@ -18,10 +19,12 @@ That is because they are not regular point symbols, but miniature images of actu
 Because the plot is saved as SVG (scalable vector graphics) format, you can zoom in to see the shape of each tree in detail.
 To make exploring the plot a little easier I put together a [web page with buttons you can press to automate zooming in and out](https://aubreymoore.github.io/animated_svg/pca.html).
 
-You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) free-style if your browser can handle SVG images at high zoom levels. 
+You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) in free-style if your browser can handle SVG images at high zoom levels. 
 The best solution for me is to use Chrome (actually Chromium) with the SVG Navigator extension loaded. This setup allows me to zoom in by 122,100,000,000% before it fails!
 
 ## Results
 - There are 3 distinct shape clusters. I have not yet figured out what is happening here.
 - Live trees and dead trees seem to spatially segregated. 
-- There is widespread noise in the form of odd shapes which appear the result of occlusions (adjacent objects glommed together). There are 6 instances apparent when the `live trees` button is pressed and 3  instances apparent when the `dead trees` button is pressed. Noisy shapes need to be detected and removed from the dataset.                                   
+- There is widespread noise in the form of odd shapes which appear to be the result of occlusions (adjacent objects glommed together).
+There are 6 instances apparent when the `live trees` button is pressed and 3  instances apparent when the `dead trees` button is pressed.
+Noisy shapes need to be detected and removed from the dataset.                                   
