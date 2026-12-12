@@ -14,9 +14,12 @@ Here is a plot of the PCA results:
 ![](temp.svg)
 
 You probably notice that the points in this plot look strange.
-That is because they are not points, but miniature images of actual tree silhouettes.
-Thanks to the magic of scalable vector graphics you can zoom in to see the shape of each tree.
+That is because they are not regular point symbols, but miniature images of actual tree silhouettes.
+Because the plot is saved as SVG (scalable vector graphics) format, you can zoom in to see the shape of each tree in detail.
 To make exploring the plot a little easier I put together a [web page with buttons you can press to automate zooming in and out](https://aubreymoore.github.io/animated_svg/pca.html).
+
+You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) if your browser can handle SVG at high zoom levels. 
+The best solution for me is to use Chrome with the SVG Navigator extension loaded.
 
 
 
