@@ -18,8 +18,10 @@ That is because they are not regular point symbols, but miniature images of actu
 Because the plot is saved as SVG (scalable vector graphics) format, you can zoom in to see the shape of each tree in detail.
 To make exploring the plot a little easier I put together a [web page with buttons you can press to automate zooming in and out](https://aubreymoore.github.io/animated_svg/pca.html).
 
-You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) if your browser can handle SVG at high zoom levels. 
-The best solution for me is to use Chrome with the SVG Navigator extension loaded.
+You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) free-style if your browser can handle SVG images at high zoom levels. 
+The best solution for me is to use Chrome (actually Chromium) with the SVG Navigator extension loaded. This setup allows me to zoom in by 122,100,000,000% before it fails!
 
-
-
+## Results
+- There are 3 distinct shape clusters. I have not yet figured out what is happening here.
+- Live trees and dead trees seem to spatially segregated. 
+- There is widespread noise in the form of odd shapes which appear the result of occlusions (adjacent objects glommed together). There are 6 instances apparent when the `live trees` button is pressed and 3  instances apparent when the `dead trees` button is pressed. Noisy shapes need to be detected and removed from the dataset.                                   
