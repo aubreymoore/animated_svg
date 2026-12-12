@@ -19,8 +19,8 @@ That is because they are not regular point symbols, but miniature images of actu
 Because the plot is saved as SVG (scalable vector graphics) format, you can zoom in to see the shape of each tree in detail.
 To make exploring the plot a little easier I put together a [web page with buttons you can press to automate zooming in and out](https://aubreymoore.github.io/animated_svg/pca.html).
 
-You can also explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) in free-style if your browser can handle SVG images at high zoom levels. 
-The best solution for me is to use Chrome (actually Chromium) with the SVG Navigator extension loaded. This setup allows me to zoom in by 122,100,000,000% before it fails!
+You can also freely explore the [raw SVG image](https://aubreymoore.github.io/animated_svg/temp.svg) if your browser can handle SVG images at high zoom levels. 
+The best solution for me is to use Chrome (actually Chromium) with the SVG Navigator extension loaded. This setup allows me to zoom in by 122,100,000,000% before failure!
 
 ## Results
 - There are 3 distinct shape clusters. I have not yet figured out what is happening here.
