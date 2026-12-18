@@ -1,7 +1,7 @@
 # README.md
 
 This repository was built to host an animated plot on a GitHub page at [https://aubreymoore.github.io/animated_svg/pca.html](https://aubreymoore.github.io/animated_svg/pca.html).
-Please have a look at the animated plot and then read the details below.
+Please have a look at the [animated plot](https://aubreymoore.github.io/animated_svg/pca.html) and then read the details below.
 
 I am working on a project to automatically detect coconut rhinoceros beetle (CRB) damage to coconut palm trees extracted from digital images by the SAM segmentation model.
 For details, see [this presentation](https://zenodo.org/records/22984117). 
