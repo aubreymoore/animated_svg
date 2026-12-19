@@ -42,7 +42,7 @@ Noisy shapes need to be detected and removed from the dataset.
 - style.css
     - controls appearance of html elements
 - temp.svg
-    - stand-alone svg file 
+    - stand-alone svg file created by `crb-2026-05-13/pca.ipynb`
     - generates a vector image of a PCA scatter plot which uses tree shape icons as point markers
     - fill color for individual icons may be set to differentiate among classes of tree shapes
 
