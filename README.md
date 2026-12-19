@@ -29,3 +29,26 @@ The best solution for me is to use Chrome (actually Chromium) with the SVG Navig
 There are 6 instances apparent when the `live trees` button is pressed and 3  instances apparent when the `dead trees` button is pressed.
 Noisy shapes need to be detected and removed from the dataset.
 - Distinctive v-shaped cuts, indicating CRB adult feeding, are evident in the tree shape displayed after the `live tree` button is pressed.                                    
+
+## Technical Notes
+
+### Files
+- pca.html
+    - the actual web page
+    - uses script.js and style.js
+- script.js
+    - javascript which implements buttons and animation
+    - reads the svg file specified in the `svg_path` constant
+- style.css
+    - controls appearance of html elements
+- temp.svg
+    - stand-alone svg file 
+    - generates a vector image of a PCA scatter plot which uses tree shape icons as point markers
+    - fill color for individual icons may be set to differentiate among classes of tree shapes
+
+### Local Testing
+Easiest way to launch a simple web browser for local testing is:
+```
+python3 -m http.server 8000
+```
+Then open PCA.html in a browser at `localhost:8000/PCA.html`

@@ -1,5 +1,6 @@
 console.clear();
 
+const svg_path = "temp.svg"
 const svgns = "http://www.w3.org/2000/svg";
 let count = 0;
 const colorArray = ["#94c356", "#46a4cc", "#a63e4b"];
@@ -33,7 +34,7 @@ function bindButtons() {
 
 async function loadSVG() {
   try {
-    const response = await fetch("temp.svg");
+    const response = await fetch(svg_path);
 
     if (!response.ok) {
       throw new Error(`HTTP error! Status: ${response.status}`);
